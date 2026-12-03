@@ -8,3 +8,5 @@ DOMAIN-SUFFIX,binance.cloud
 DOMAIN-SUFFIX,bnbstatic.com
 DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binancezh.com
+DOMAIN,public.bscdnweb.com
+DOMAIN,static.bscdnweb.com
