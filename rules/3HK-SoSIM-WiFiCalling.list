@@ -1,0 +1,6 @@
+# 3HK / SoSIM Wi-Fi Calling
+DOMAIN-SUFFIX,mcc454.pub.3gppnetwork.org
+IP-CIDR,120.88.224.5/32,no-resolve
+IP-CIDR,120.88.224.6/32,no-resolve
+IP-CIDR,120.88.240.5/32,no-resolve
+IP-CIDR,120.88.240.6/32,no-resolve
