@@ -1,5 +1,14 @@
 # 3HK / SoSIM Wi-Fi Calling
+
+# 设备及 eSIM 相关服务
+DOMAIN,device.three.com.hk
+DOMAIN,hthk.esimcase.com
+
+# ePDG
+DOMAIN,wlan.three.com.hk
 DOMAIN-SUFFIX,mcc454.pub.3gppnetwork.org
+
+# ePDG IPv4
 IP-CIDR,120.88.224.5/32,no-resolve
 IP-CIDR,120.88.224.6/32,no-resolve
 IP-CIDR,120.88.240.5/32,no-resolve
