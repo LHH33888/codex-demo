@@ -1,0 +1,67 @@
+# Surge RULE-SET: OpenAI + Claude
+# Updated: 2026-12-05
+
+# OpenAI / ChatGPT
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+# Voice / LiveKit
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN,openai-api.arkoselabs.com
+
+# Claude / Anthropic
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN,cdn.usefathom.com
+
+# Authentication / certificates
+# DOMAIN,challenges.cloudflare.com
+DOMAIN-SUFFIX,identrust.com
+DOMAIN-SUFFIX,workos.com
+DOMAIN-SUFFIX,workoscdn.com
+DOMAIN,workos.imgix.net
+
+# Statsig
+DOMAIN-SUFFIX,statsig.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,statsigcdn.com
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,featureassets.org
+DOMAIN-SUFFIX,prodregistryv2.org
+DOMAIN-SUFFIX,assetsconfigcdn.org
+DOMAIN-SUFFIX,beyondwickedmapping.org
+
+# Intercom / Segment / Datadog
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,browser-intake-datadoghq.com
+DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
+
+# Optional (disabled)
+# DOMAIN-SUFFIX,stripe.com
+# DOMAIN-SUFFIX,stripe.network
+# DOMAIN-SUFFIX,sentry.io
+# DOMAIN-SUFFIX,sora.com
+# DOMAIN-SUFFIX,claude.app
+# DOMAIN-SUFFIX,claudeartifacts.com
+# DOMAIN-SUFFIX,authkit.app
+# DOMAIN-SUFFIX,datadoghq.com
+# DOMAIN-SUFFIX,recaptcha.net
+# DOMAIN-SUFFIX,ai.com
+# DOMAIN,storage.googleapis.com
+# DOMAIN-KEYWORD,openai
+# DOMAIN-KEYWORD,anthropic
